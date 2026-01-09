@@ -1,4 +1,4 @@
-package Sorting;
+package sorting;
 
 public class SelectionSort {
     public static <T extends Comparable<T>> void selectionSort(T[] arr) {

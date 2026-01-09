@@ -1,4 +1,4 @@
-package Sorting;
+package sorting;
 
 public class MergeSort {
     public static <T extends Comparable<T>> void divide(T[] arr, int si, int ei) {
